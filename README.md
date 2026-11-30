@@ -60,11 +60,7 @@ To roll back, select the generated `ORIGINAL_DRIVER_FIXED_OFFLINE.odx` from your
 2. **Disable** by turning the selector to any other valid position and holding the same button for about three seconds. **Three slow flashes** confirm the change.
 3. Release the button before repeating the gesture. The module reads the selector at the end of the hold. The LED flashes when the setting changes, then resumes showing the state of the rear-window lock.
 4. To fold the mirrors with the feature enabled, switch off the ignition, close the doors and lock the car with a short press on the remote or with KESSY. The setting persists across power cycles. The factory state defaults to enabled.
-
-## Verification
-
-The reference V4 for `0555` passed 30 firmware tests and eight bootloader-parser cases offline. The generator reproduces the reference BIN byte for byte. Both generated ODX files carry a credit comment before the root element. The `0555` application data and CRC32 match the reference ODX. The generator also produces an offline-verified ODX for `0501`. The Windows EXE passed both inputs under Wine in Windows 7 mode. V4 flashing, rollback and mirror operation still require testing on the ECU.
-
+   
 ## Rebuild the Windows EXE
 
 Use CPython 3.8.10 x64 with Tcl/Tk installed. Place your local `clippy.ico` and the verified ODX template beside the Python files. Run these commands in PowerShell from the source folder.
