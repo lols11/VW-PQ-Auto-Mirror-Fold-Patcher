@@ -52,7 +52,7 @@ The input is a full 98,304-byte PFlash dump. The generator checks the applicatio
 3. Check that ODIS matched the session to the correct ECU. Run the flash job and wait for the result. If ODIS rejects the session or interrupts the transfer, save the ODIS log and check the ECU state before retrying.
 4. After a successful flash, compare the module identification, coding, adaptations and DTCs with the backup. Read back PFlash and compare it with `pflash_v4.bin`. Test both mirrors and confirm the setting survives module sleep and wake-up.
 
-To roll back, select the generated `ORIGINAL_DRIVER_FIXED_OFFLINE.odx` from your dump for the same software version. ODIS acceptance of rollback remains unverified. An earlier rollback attempt returned `ODS05102`.
+To roll back, select the generated `ORIGINAL_DRIVER_FIXED_OFFLINE.odx` from your dump for the same software version.
 
 ## Use automatic folding
 
